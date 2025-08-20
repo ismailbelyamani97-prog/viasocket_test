@@ -1,0 +1,3 @@
+curl -X POST https://flow.sokt.io/func/scrifSbWSUws \
+   -H "Content-Type: application/json" \
+   -d '{"handle": "healthy.hair.usa", "limit": 1}'
